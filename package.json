@@ -1,8 +1,7 @@
 {
-  "name": "mcp-inception",
+  "name": "@iflow-mcp/mcp-inception",
   "version": "0.1.0",
   "description": "Call another mcp client from your mcp client. Delegate tasks, offload context windows. An agent for your agent",
-  "private": true,
   "type": "module",
   "bin": {
     "mcp-inception": "./build/index.js"

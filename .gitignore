@@ -2,3 +2,12 @@ node_modules/
 build/
 *.log
 .env*build
+level.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+.Python
+develop-eggs/
